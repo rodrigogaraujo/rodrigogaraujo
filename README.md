@@ -30,6 +30,7 @@ I build web, mobile and AI products end to end, from the database schema to the 
 - **[microsoft/playwright](https://github.com/microsoft/playwright)**: fixed the `TestInfo` example in the docs and type hints ([#44049](https://github.com/microsoft/playwright/pull/44049))
 - **[Arize-ai/phoenix](https://github.com/Arize-ai/phoenix)**: IPv6 gRPC endpoint fix in `phoenix-otel` ([#17820](https://github.com/Arize-ai/phoenix/pull/17820)) and `PHOENIX_ALLOWED_ORIGINS` parsing fix ([#17840](https://github.com/Arize-ai/phoenix/pull/17840))
 - **[rajudandigam/agent-inspect](https://github.com/rajudandigam/agent-inspect)**: token budget checks now fail when an LLM call records no token usage ([#535](https://github.com/rajudandigam/agent-inspect/pull/535)) and the built-in writers now honor the `traceSafety` set on `createInspector` ([#559](https://github.com/rajudandigam/agent-inspect/pull/559))
+- **[langchain-ai/langchain-redis](https://github.com/langchain-ai/langchain-redis)**: the vector store no longer raises `UnicodeDecodeError` on HASH records when the Redis client uses `decode_responses=True` ([#247](https://github.com/langchain-ai/langchain-redis/pull/247))
 
 ### Stack
 
